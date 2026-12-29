@@ -1,5 +1,6 @@
 package com.messagerie.messagerieapp.client;
 
+import com.messagerie.messagerieapp.util.Env;
 import com.messagerie.messagerieapp.util.NetworkMessage;
 
 import java.io.ObjectInputStream;
@@ -8,7 +9,7 @@ import java.net.Socket;
 
 public class Client {
 
-    private static final String SERVER_IP   = "192.168.1.29";
+    private static final String SERVER_IP   = Env.lire("MESSAGERIE_SERVEUR", "localhost");
     private static final int    SERVER_PORT = 5000;
 
     private Socket             socket;
