@@ -2,7 +2,7 @@
 
 Messagerie instantanée de bureau en Java : un serveur, plusieurs clients JavaFX, et des messages qui passent par le réseau.
 
-Projet d'étude de Licence 3 Génie Logiciel (Groupe ISI, Dakar).
+Projet d'étude de Licence 3 Génie Logiciel (Groupe ISI, Dakar), réalisé en binôme.
 
 ## Fonctions
 
